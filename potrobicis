@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Términos y Condiciones - Potrobicis</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; background-color: #f9f9f9; color: #333; }
+  h1 { color: #007bff; }
+  .contenedor { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  button { background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+  button:hover { background-color: #0056b3; }
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <h1>Términos y Condiciones de Uso - Potrobicis</h1>
+  <p><strong>Última actualización:</strong> Octubre 2025</p>
+  <p>Bienvenido(a) a <strong>Potrobicis</strong>, una aplicación digital operada por Alejandro Martiñon Maldonado...</p>
+
+  <p>(1. Objeto
+El presente documento regula el uso, acceso y funcionamiento de la aplicación Potrobicis,
+así como las condiciones bajo las cuales EL USUARIO puede utilizar los servicios de renta
+de bicicletas disponibles.
+2. Registro y cuenta de usuario
+1. 2. 3. Para utilizar los servicios, EL USUARIO deberá crear una cuenta proporcionando
+información veraz, completa y actualizada.
+EL USUARIO será responsable del uso de su cuenta y de mantener la
+confidencialidad de su contraseña.
+EL PROVEEDOR se reserva el derecho de suspender o cancelar cuentas que
+presenten actividad fraudulenta o incumplan estos términos.
+3. Uso de la aplicación
+1. 2. 3. EL USUARIO se compromete a utilizar las bicicletas y la aplicación de manera
+responsable, cumpliendo las normas de tránsito y seguridad.
+No se permite el uso de las bicicletas para actividades ilícitas, de riesgo o fuera de
+las zonas autorizadas.
+EL PROVEEDOR no será responsable por accidentes o daños derivados de un uso
+inadecuado del servicio.
+4. Pagos y tarifas
+1. 2. 3. Los costos de renta se mostrarán claramente en la aplicación antes de confirmar
+cada uso.
+Los pagos se efectuarán a través de los medios electrónicos integrados en la app.
+EL PROVEEDOR podrá modificar las tarifas previa notificación dentro de la
+aplicación.
+5. Responsabilidad del usuario
+EL USUARIO será responsable de:
+• Cuidar la bicicleta durante el tiempo de uso.
+• Devolverla en el punto o estación designada.
+• Notificar de inmediato cualquier daño, robo o mal funcionamiento.
+Los costos por reparación, pérdida o robo serán cargados al método de pago registrado,
+conforme a la tabla de cargos visible en la app.
+6. Limitación de responsabilidad
+EL PROVEEDOR no garantiza la disponibilidad ininterrumpida del servicio y no será
+responsable por fallas técnicas, interrupciones o daños indirectos derivados del uso o
+imposibilidad de uso de la app.
+7. Propiedad intelectual
+Todos los contenidos, logotipos, marcas y software de Potrobicis son propiedad de EL
+PROVEEDOR o de sus licenciatarios. Queda prohibida su reproducción o modificación sin
+autorización expresa.
+8. Protección de datos personales
+EL PROVEEDOR podrá recopilar y tratar datos personales conforme al Aviso de
+Privacidad disponible dentro de la aplicación.
+Los datos se manejan conforme a la Ley Federal de Protección de Datos Personales en
+Posesión de los Particulares.
+9. Modificaciones
+EL PROVEEDOR podrá modificar en cualquier momento estos Términos y Condiciones.
+Las modificaciones se publicarán en la app y entrarán en vigor en la fecha de su
+publicación. El uso continuado implicará la aceptación de los cambios.
+10. Terminación
+EL USUARIO podrá cancelar su cuenta en cualquier momento.
+EL PROVEEDOR podrá suspender el acceso por incumplimiento de estos términos o uso
+indebido de los servicios.
+11. Legislación aplicable y jurisdicción
+El presente acuerdo se rige por las leyes de los Estados Unidos Mexicanos. Para cualquier
+controversia, las partes se someten a los tribunales competentes de la Ciudad de México,
+renunciando a cualquier otro fuero.
+12. Aceptación electrónica
+Al hacer clic en “Acepto” o registrarse en Potrobicis, EL USUARIO reconoce haber leído,
+entendido y aceptado plenamente los presentes Términos y Condiciones de Uso, otorgando)</p>
+
+  <hr>
+  <label>
+    <input type="checkbox" id="acepto"> He leído y acepto los Términos y Condiciones
+  </label>
+  <br><br>
+  <button onclick="aceptar()">Aceptar</button>
+
+  <p id="resultado" style="margin-top:20px; font-weight:bold;"></p>
+</div>
+
+<script>
+function aceptar() {
+  const checkbox = document.getElementById('acepto');
+  const resultado = document.getElementById('resultado');
+  if (checkbox.checked) {
+    resultado.textContent = "✅ Contrato aceptado electrónicamente por el usuario " + new Date().toLocaleString();
+  } else {
+    resultado.textContent = "⚠️ Debes aceptar los términos para continuar.";
+  }
+}
+</script>
+</body>
+</html> 
